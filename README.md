@@ -24,6 +24,8 @@ Please note: this is an **unofficial mod**. It is not affiliated with or endorse
 
 This mod brings **Cultic** to virtual reality. Dark, gritty and relentless, it throws you against a whole cult with an arsenal of old-school weapons, a perfect fit for VR.
 
+This mod is a modification of an initial version by **D-Rey86**.
+
 This game wasn't picked at random: it is one of the top 10 arcade retro FPS shooters of the last 10 years.
 If you loved Doom, Quake or Wolfenstein, I seriously encourage you to buy Cultic and try the VR mod.
 
