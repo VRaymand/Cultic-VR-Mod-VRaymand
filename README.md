@@ -24,6 +24,8 @@ If you loved Doom, Quake or Wolfenstein, I seriously encourage you to buy Cultic
 
 This mod was designed and tested with **Virtual Desktop** and the **VDXR** runtime.
 
+Some of the game's moves have been disabled due to the lack of buttons on VR controllers.
+
 > This repository only contains the mod files. No game files are included: you need to own a legal copy of Cultic.
 
 ## Installation
