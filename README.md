@@ -58,6 +58,12 @@ The game should then launch in VR.
 
 > Note: the game's first screens (title menu, etc.) are displayed in 2D/flat mode.
 
+## Controls
+
+![Cultic VR controls for Quest / Touch controllers](docs/controls.png)
+
+> Reminder: some of the game's moves could not be mapped due to the lack of buttons on VR controllers.
+
 ## Status
 
 In development.
