@@ -36,6 +36,9 @@ Your game folder should look like this:
 ![Cultic_VR folder in the CULTIC game directory](docs/install.png)
 
 3. Start **Virtual Desktop** (with the **VDXR** runtime).
+
+![Virtual Desktop Streamer: OpenXR Runtime set to VDXR](docs/vdxr.png)
+
 4. Open the **Cultic_VR** folder and run the launcher **Run_Cultic_VR.bat**:
 
 ![Run_Cultic_VR.bat launcher in the Cultic_VR folder](docs/launch.png)
