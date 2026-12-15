@@ -11,6 +11,8 @@
 
 A VR enthusiast for several years, I decided to create VR mods mainly targeting arcade, gameplay-driven games, with VR controls simplified as much as possible.
 
+This project was made possible thanks to AI, which helped me design and build these mods.
+
 ## Cultic (VRaymand VR-Mod)
 
 This mod brings **Cultic** to virtual reality. Dark, gritty and relentless, it throws you against a whole cult with an arsenal of old-school weapons, a perfect fit for VR.
