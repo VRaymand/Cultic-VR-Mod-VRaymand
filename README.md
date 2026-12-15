@@ -26,7 +26,12 @@ This mod was designed and tested with **Virtual Desktop** and the **VDXR** runti
 
 ## Installation
 
-Coming soon.
+1. Open the mod's zip file.
+2. Drop the **Cultic_VR** folder into the game's directory (for example `Steam\steamapps\common\CULTIC`).
+
+That's it! Your game folder should look like this:
+
+![Cultic_VR folder in the CULTIC game directory](docs/install.png)
 
 ## Status
 
