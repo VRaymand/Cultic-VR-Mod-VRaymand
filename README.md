@@ -7,14 +7,20 @@
                 /____/                                
 ```
 
-# Cultic (VRaymand VR-Mod)
+## INTRO
 
 A VR enthusiast for several years, I decided to create VR mods mainly targeting arcade, gameplay-driven games, with VR controls simplified as much as possible.
 
-These games weren't picked at random: they are among the top boomer shooters of the last 10 years.
-If you loved Doom, Quake or Wolfenstein, I seriously encourage you to buy these games and try the VR mod.
+## Cultic (VRaymand VR-Mod)
 
-All mods were designed and tested with **Virtual Desktop** and the **VDXR** runtime.
+This mod brings **Cultic** to virtual reality. Dark, gritty and relentless, it throws you against a whole cult with an arsenal of old-school weapons, a perfect fit for VR.
+
+This game wasn't picked at random: it is one of the top 10 arcade retro FPS shooters of the last 10 years.
+If you loved Doom, Quake or Wolfenstein, I seriously encourage you to buy Cultic and try the VR mod.
+
+🛒 **[Buy Cultic on Steam](https://store.steampowered.com/app/1684930/CULTIC/)**
+
+This mod was designed and tested with **Virtual Desktop** and the **VDXR** runtime.
 
 > This repository only contains the mod files. No game files are included: you need to own a legal copy of Cultic.
 
